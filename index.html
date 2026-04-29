@@ -1,0 +1,149 @@
+# ===============================
+# ATI SYSTEM (FULL VERSION) 🚀
+# ===============================
+
+print("=== ATI (Astronomy Technology International) 🚀 ===")
+
+# === BUAT AKUN ===
+print("\n=== BUAT AKUN ===")
+username = input("Buat Username: ")
+password = input("Buat Password: ")
+
+# === LOGIN ===
+print("\n=== LOGIN ===")
+attempt = 0
+max_attempt = 3
+
+while attempt < max_attempt:
+    u = input("Username: ")
+    p = input("Password: ")
+
+    if u == username and p == password:
+        print("Login berhasil! 🚀")
+        break
+    else:
+        attempt += 1
+        print("Salah! Sisa:", max_attempt - attempt)
+
+if attempt == max_attempt:
+    print("Login gagal ❌")
+    exit()
+
+# ===============================
+# === MENU SYSTEM ===
+# ===============================
+while True:
+    print("\n=== MENU UTAMA ===")
+    print("1. Astronomy (English)")
+    print("2. English Learning")
+    print("3. Math (ITB Style)")
+    print("4. NASA Challenge")
+    print("5. Coding Lesson")
+    print("6. IPA Lesson")
+    print("7. Exit")
+
+    pilih = input("Pilih menu: ")
+
+    # 🌌 ASTRONOMY
+    if pilih == "1":
+        print("\n--- SOLAR SYSTEM ---")
+        score = 0
+        questions = [
+            ("1. Center of Solar System?", "sun"),
+            ("2. Our planet?", "earth"),
+            ("3. Closest planet?", "mercury"),
+            ("4. Red planet?", "mars"),
+            ("5. Largest planet?", "jupiter"),
+            ("6. Earth's satellite?", "moon"),
+            ("7. Our galaxy?", "milky way"),
+            ("8. Does Sun shine? (yes/no)", "yes"),
+            ("9. Planet with rings?", "saturn"),
+            ("10. Is Earth a star? (yes/no)", "no"),
+            ("11. Force keeps orbit?", "gravity")
+        ]
+
+        for q, a in questions:
+            if input(q + " ").lower() == a:
+                print("Correct ✅")
+                score += 1
+            else:
+                print("Wrong ❌")
+
+        print("Score Astronomy:", score, "/11 🌌")
+
+    # 🇬🇧 ENGLISH
+    elif pilih == "2":
+        print("\n--- ENGLISH ---")
+        score = 0
+
+        if "ate" in input("1. Saya makan nasi tadi pagi: ").lower():
+            score += 1
+        if "went" in input("2. Saya pergi ke sekolah kemarin: ").lower():
+            score += 1
+        if "played" in input("3. Saya bermain bola kemarin: ").lower():
+            score += 1
+
+        print("Score English:", score, "/3 🇬🇧")
+
+    # 🧠 MATH
+    elif pilih == "3":
+        print("\n--- MATH ITB STYLE ---")
+        score = 0
+
+        if input("1. Keliling 15, pusat? ") == "30": score += 1
+        if input("2. Keliling 20, pusat? ") == "40": score += 1
+        if input("3. 2x = 40, x? ") == "20": score += 1
+        if input("4. 3x = 60, x? ") == "20": score += 1
+        if input("5. 2x + 10 = 30, x? ") == "10": score += 1
+        if input("6. 2x + 6 = 30, x? ") == "12": score += 1
+        if input("7. x + 10 = 20, x? ") == "10": score += 1
+        if input("8. 5x = 100, x? ") == "20": score += 1
+        if input("9. 4x = 20, x? ") == "5": score += 1
+        if input("10. Keliling 25, pusat? ") == "50": score += 1
+
+        print("Score Math:", score, "/10 🔥")
+
+    # 🚀 NASA
+    elif pilih == "4":
+        print("\n--- NASA CHALLENGE 😈 ---")
+        score = 0
+
+        if input("1. 100km/2h=? ") == "50": score += 1
+        if input("2. 200km/4h=? ") == "50": score += 1
+        if input("3. 2,4,8,16,...? ") == "32": score += 1
+        if input("4. 3,6,12,...? ") == "24": score += 1
+        if input("5. Sun is a star? (yes/no) ") == "yes": score += 1
+        if input("6. Earth is planet number? ") == "3": score += 1
+        if input("7. 10 x 5 = ? ") == "50": score += 1
+
+        print("Score NASA:", score, "/7 🚀")
+
+    # 💻 CODING
+    elif pilih == "5":
+        print("\n--- CODING LESSON ---")
+        score = 0
+
+        if "output" in input("1. Fungsi print()? ").lower(): score += 1
+        if "input" in input("2. Fungsi input()? ").lower(): score += 1
+        if "if" in input("3. Untuk apa if? ").lower(): score += 1
+
+        print("Score Coding:", score, "/3 💻")
+
+    # 🔬 IPA
+    elif pilih == "6":
+        print("\n--- IPA LESSON ---")
+        score = 0
+
+        if "kerak" in input("1. Lapisan terluar bumi? ").lower(): score += 1
+        if "mantel" in input("2. Lapisan tengah bumi? ").lower(): score += 1
+        if "inti" in input("3. Lapisan terdalam bumi? ").lower(): score += 1
+
+        print("Score IPA:", score, "/3 🔬")
+
+    # EXIT
+    elif pilih == "7":
+        print("Good luck future astronaut 🚀")
+        break
+
+    else:
+        print("Pilihan tidak valid ❌")
